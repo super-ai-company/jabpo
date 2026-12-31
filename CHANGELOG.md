@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 (2026-12-31)
+
+- With a phone each: when a tie sends you to a second vote, a late tap from the first vote no longer counts in it.
+
 ## 1.1.1 (2026-12-31)
 
 - Opens straight into the dark: no white flash. On small phones with large text, a crowded table shows every player’s number in full.
