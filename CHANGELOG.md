@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.4 (2027-01-01)
+
+- Two players with the same name now each keep their own points; the second one is shown as “Ann 2”.
+- Players without a name keep their points when you change the app language.
+- On small phones with large text, all the words to guess from fit on the screen.
+
 ## 1.1.3 (2026-12-31)
 
 - With a phone each: “Not that one.” no longer pops up again when you go back to the room or start the next game.
