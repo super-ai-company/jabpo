@@ -1,0 +1,9 @@
+# Changelog
+
+## 1.1.0 (2026-12-31)
+
+- Play with a phone each. Join the same Wi-Fi or hotspot, open a room and everyone sees their own word on their own phone.
+
+## 1.0.0 (2026-12-30)
+
+- First version: classic undercover and No word modes, 12 word packs, your own words, no internet needed.
