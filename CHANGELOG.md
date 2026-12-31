@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 (2026-12-31)
+
+- With a phone each: “Not that one.” no longer pops up again when you go back to the room or start the next game.
+
 ## 1.1.2 (2026-12-31)
 
 - With a phone each: when a tie sends you to a second vote, a late tap from the first vote no longer counts in it.
