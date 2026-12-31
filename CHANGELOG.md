@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-31)
+
+- Opens straight into the dark: no white flash. On small phones with large text, a crowded table shows every player’s number in full.
+
 ## 1.1.0 (2026-12-31)
 
 - Play with a phone each. Join the same Wi-Fi or hotspot, open a room and everyone sees their own word on their own phone.
